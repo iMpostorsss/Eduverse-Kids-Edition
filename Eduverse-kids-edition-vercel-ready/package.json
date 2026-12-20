@@ -1,0 +1,8 @@
+{
+  "name": "eduverse-kids-edition",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node unpack.mjs"
+  }
+}

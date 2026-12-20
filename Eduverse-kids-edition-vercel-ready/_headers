@@ -1,0 +1,5 @@
+# EDUVERSE Hybrid Asset Headers for Gemini Canvas, HP, Tablet & Laptop
+/assets/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Cache-Control: public, max-age=31536000, immutable
